@@ -149,9 +149,9 @@ dependencies {
     implementation("sh.calvin.reorderable:reorderable:2.4.3")
 
     "fullImplementation"("dev.chrisbanes.haze:haze:1.6.0")
-    "fullImplementation"("androidx.camera:camera-camera2:1.4.2")
-    "fullImplementation"("androidx.camera:camera-lifecycle:1.4.2")
-    "fullImplementation"("androidx.camera:camera-view:1.4.2")
+    "fullImplementation"("androidx.camera:camera-camera2:1.5.0")
+    "fullImplementation"("androidx.camera:camera-lifecycle:1.5.0")
+    "fullImplementation"("androidx.camera:camera-view:1.5.0")
     "fullImplementation"("com.google.mlkit:barcode-scanning:17.3.0")
 
     testImplementation("junit:junit:4.13.2")
